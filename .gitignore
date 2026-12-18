@@ -1,0 +1,29 @@
+# Private Python environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Local experiment outputs and downloaded data
+artifacts/
+runs/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+data/cache/
+logs/
+*.log
+
+# Local secrets
+.env
+.env.*
+!.env.example

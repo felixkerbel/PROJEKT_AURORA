@@ -1,0 +1,5 @@
+{
+    "fixture_id": "aurora-m0-smoke",
+    "kind": "synthetic",
+    "description": "Tiny local fixture for checking that AURORA starts without a network connection."
+}
