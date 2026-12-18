@@ -1022,7 +1022,7 @@ The following local checks were run on the Windows development workstation:
 - `python -m aurora_lab smoke`: loaded the local synthetic fixture successfully.
 - `python -m aurora_lab --help` and the installed `aurora --help`: both displayed CLI help successfully.
 
-The CI workflow is configured to run these CPU-only checks on Ubuntu and Windows with Python 3.12. The workflow passed on both platforms for commit `3cc736b` ([GitHub Actions run](https://github.com/felixkerbel/PROJEKT_AURORA/actions/runs/50328362570)). Local Windows results are also verified. These checks do not claim that model training or a benchmark was run.
+The CI workflow is configured to run these CPU-only checks on Ubuntu and Windows with Python 3.12. The workflow passed on both platforms for commit `a772b4a` ([GitHub Actions run](https://github.com/felixkerbel/PROJEKT_AURORA/actions/runs/50328558997)). Local Windows results are also verified. These checks do not claim that model training or a benchmark was run.
 
 ---
 
