@@ -943,7 +943,7 @@ R3 is an external outcome, not a guaranteed milestone. Report the highest level 
 
 ## 16. Command-line interface and developer workflow
 
-The CLI is the primary interaction surface. Commands below describe the intended interface; **none are claimed to work until implemented and tested**. Start with one command for an offline smoke test.
+The CLI is the primary interaction surface. The table describes the intended interface; commands are available only after they are implemented. The M0 `aurora smoke` command is implemented and tested, while the other listed commands remain planned. Start with the offline smoke command.
 
 | Planned command | Purpose |
 | --- | --- |
@@ -1022,7 +1022,7 @@ The following local checks were run on the Windows development workstation:
 - `python -m aurora_lab smoke`: loaded the local synthetic fixture successfully.
 - `python -m aurora_lab --help` and the installed `aurora --help`: both displayed CLI help successfully.
 
-The CI workflow is configured to run these CPU-only checks on Ubuntu and Windows with Python 3.12. Local Windows results are verified; GitHub Actions results are reported separately after a workflow run. These checks do not claim that model training or a benchmark was run.
+The CI workflow is configured to run these CPU-only checks on Ubuntu and Windows with Python 3.12. The workflow passed on both platforms for commit `3cc736b` ([GitHub Actions run](https://github.com/felixkerbel/PROJEKT_AURORA/actions/runs/50328362570)). Local Windows results are also verified. These checks do not claim that model training or a benchmark was run.
 
 ---
 
@@ -1538,4 +1538,4 @@ These are references for learning, implementation decisions, licensing review, a
 ---
 
 **Project owner:** Felix Kerbel  
-**Current status:** Research and engineering specification. Implementation begins at Milestone M0.
+**Current status:** M0 repository foundation implemented; the research and model milestones remain prospective.
